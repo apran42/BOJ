@@ -14,6 +14,7 @@ import sys
 n = int(sys.stdin.readline())
 adjacency_matrix = [list(map(int, sys.stdin.readline().split())) for _ in range(n)]
 
+# 플로이드 워셜
 for mid in range(n):
     for start in range(n):
         for end in range(n):
